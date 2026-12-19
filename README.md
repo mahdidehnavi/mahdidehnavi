@@ -75,7 +75,13 @@
       height="50"
     />
   </a>
-
+<a href="https://www.comptia.org/certifications/network" target="_blank" rel="noreferrer">
+  <img
+    src="https://img.shields.io/badge/Network%2B-0077C8?style=for-the-badge&logo=comptia&logoColor=white"
+    alt="CompTIA Network+"
+    height="50"
+  />
+</a>
   <a href="https://github.com/" target="_blank" rel="noreferrer">
     <img
       src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
